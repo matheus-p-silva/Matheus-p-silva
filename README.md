@@ -8,15 +8,13 @@ Me chamo Matheus Pereira da Silva, tenho 16 anos e sou de Minas Gerais. Estou cu
     <a href="https://github.com/matheus-p-silva?tab=repositories&sort=stargazers">
         <img 
             alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/matheus-p-silva?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+            src="https://custom-icon-badges.demolab.com/github/stars/matheus-p-silva?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas&cache=1"
         />
     </a>
     <a href="https://github.com/matheus-p-silva?tab=followers">
         <img 
             alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/matheus-p-silva?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
+            src="https://custom-icon-badges.demolab.com/github/followers/matheus-p-silva?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white&cache=1"
         />
     </a>
 </p>
@@ -49,24 +47,4 @@ Me chamo Matheus Pereira da Silva, tenho 16 anos e sou de Minas Gerais. Estou cu
 />
 
 <br/>
-<br/>
-
-<div align="left">
-  <a href="https://github.com/matheus-p-silva">
-    <img 
-      height="180em" 
-      src="https://github-readme-stats.vercel.app/api?username=matheus-p-silva&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-      alt="Estatísticas do GitHub"
-    />
-  </a>
-
-  <a href="https://github.com/matheus-p-silva">
-    <img 
-      height="180em" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheus-p-silva&theme=tokyonight&layout=compact&langs_count=7&card_width=350&hide=html,css,javascript,jupyter%20notebook" 
-      alt="Linguagens mais usadas"
-    />
-  </a>
-</div>
-
 <br/>
