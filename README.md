@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Back-end em Desenvolvimento`**
 
-Me chamo Matheus Pereira da Silva, tenho 16 anos e sou de Minas Gerais. Estou cutsando o ensino médio no IFNMG, com o curso técnico em informática. Sou entusiasta da tecnologia e estou desenvolvendo meu conhecimento e ir atrás de mais experiências e oportunidades na área de tecnologia. LinkedIn: [Matheus Pereira](https://www.youtube.com/@larissakich)"
+Me chamo Matheus Pereira da Silva, tenho 16 anos e sou de Minas Gerais. Estou cutsando o ensino médio no IFNMG, com o curso técnico em informática. Sou entusiasta da tecnologia e estou desenvolvendo meu conhecimento e ir atrás de mais experiências e oportunidades na área de tecnologia. LinkedIn: [Matheus Pereira](https://www.youtube.com/@larissakich)" Contato: matheuspsilva.contato@gmail.com
 
 <p align="left">
     <a href="https://github.com/matheus-p-silva?tab=repositories&sort=stargazers">
